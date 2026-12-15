@@ -7,3 +7,9 @@ class Speaker:
 
     def goodbye(self):
         return f"Прощай, {self.name}!"
+
+def length(string):
+    counter = 0
+    for symbol in string:
+        counter += 1
+    return counter
